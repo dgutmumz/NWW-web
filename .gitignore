@@ -1,0 +1,9 @@
+# QA artifacts
+_preview-*.png
+
+# search index
+.memsearch/
+
+# Windows junk
+*:Zone.Identifier
+_legacy/
