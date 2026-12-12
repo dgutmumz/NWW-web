@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Model Deployment — Private AI on Your Infrastructure | NWW</title>
+    <meta name="description" content="Deploy open-weight LLMs on your own hardware. NWW handles GPU sizing, model selection, benchmarking, integration and ongoing operations — your data never leaves your network.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav">
+        <a class="brand" href="index.html">
+            <img src="Images-NWW/NWW-logo-small.png" alt="NWW — Networks Work, Inc.">
+            <span class="brand-tag">Networks Work, Inc.<br>AI Consulting &amp; Security</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown active">
+                <a href="services.html">AI Services <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="services.html">All AI Services<small>The full portfolio at a glance</small></a>
+                    <a href="deployment.html">Local Model Deployment<small>Private AI on your own hardware</small></a>
+                    <a href="knowledge-base.html">LLM Wiki Knowledge Base<small>Your company knowledge, searchable</small></a>
+                    <a href="agents.html">Agentic Apps &amp; Support Bots<small>Software that acts, not just answers</small></a>
+                    <a href="security.html">AI Security Consulting<small>Protect your data, models and users</small></a>
+                    <a href="transformation.html">AI Transformation &amp; Adoption<small>Strategy, roadmap and enablement</small></a>
+                </div>
+            </li>
+            <li><a href="security.html">AI Security</a></li>
+            <li><a href="transformation.html">Transformation</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="btn btn-cta btn-nav" href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero page-hero">
+    <div class="container hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <a href="services.html">AI Services</a> / Local Model Deployment</div>
+        <div class="eyebrow">Private AI · On-Premises</div>
+        <h1>Your models. <span class="hl">Your hardware.</span> Your data never leaves the building.</h1>
+        <p class="lead">Local model deployment puts capable open-weight LLMs — Llama, Qwen, Mistral and friends — on servers you own. Same intelligence for real business work, zero data egress, and costs you can predict.</p>
+        <div class="hero-actions">
+            <a class="btn btn-cta" href="contact.html">Plan My Private AI</a>
+            <a class="btn btn-ghost" href="#compare">Cloud API vs Local</a>
+        </div>
+    </div>
+    <img class="hero-banner" src="Images-NWW/Infrastructure-T5b.png" alt="AI infrastructure engineered and managed by NWW">
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="feature-row">
+            <div class="feature-copy reveal">
+                <span class="kicker">Why go local</span>
+                <h2>Privacy and control are features — and so is the cost curve.</h2>
+                <p>Public AI tools are fine for brainstorming. They're a liability for anything with customer data, health records, cardholder data, or competitive plans. A deployed model removes the dilemma: your prompts, your documents, your answers — inside your perimeter.</p>
+                <ul class="checklist">
+                    <li>Works in air-gapped and regulated environments</li>
+                    <li>No per-token surprise bills — capacity is owned, not rented</li>
+                    <li>Latency you control; works even when the internet doesn't</li>
+                    <li>Model choice is yours — swap models as open weights improve</li>
+                </ul>
+            </div>
+            <div class="feature-media"><img src="Images-NWW/DC-T5.jpg" alt="Data center ready GPU deployment"></div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="compare">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Honest comparison</span>
+            <h2>Public AI, cloud APIs, or local deployment?</h2>
+            <p>There's no single right answer — so we engineer hybrid setups with one policy governing all three.</p>
+        </div>
+        <div class="table-wrap reveal">
+            <table class="compare">
+                <thead>
+                    <tr><th>Dimension</th><th>Public AI tools</th><th>Cloud LLM APIs</th><th class="hl">Local deployment (NWW)</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Data location</td><td class="bad">Third-party servers</td><td class="bad">Vendor cloud, often cross-border</td><td class="good">Inside your network</td></tr>
+                    <tr><td>Compliance fit (PCI, PHI, internal)</td><td class="bad">Usually prohibited</td><td class="bad">Contract-dependent</td><td class="good">You define the boundary</td></tr>
+                    <tr><td>Cost at volume</td><td class="good">Low</td><td class="bad">Grows with every request</td><td class="good">Fixed, predictable</td></tr>
+                    <tr><td>Offline / resilient</td><td class="bad">No</td><td class="bad">No</td><td class="good">Yes</td></tr>
+                    <tr><td>Cutting-edge reasoning</td><td class="good">Yes</td><td class="good">Yes</td><td>Close — and improving monthly</td></tr>
+                    <tr><td>Who operates it</td><td>Vendor</td><td>Vendor</td><td class="good">NWW, on your hardware</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-head center">
+            <span class="kicker">What you get</span>
+            <h2>A deployment, not a download.</h2>
+        </div>
+        <div class="grid reveal">
+            <div class="card">
+                <h3>Sizing &amp; Build</h3>
+                <p>GPU selection, server build or cloud-hosted private setup, power/cooling/rack reality checks — because we've racked data centers before.</p>
+            </div>
+            <div class="card">
+                <h3>Model Selection &amp; Tuning</h3>
+                <p>Open-weight model and runtime engine chosen for your hardware and throughput target — Ollama, llama.cpp or vLLM — then benchmarked on <i>your</i> tasks, quantized, retrieval-hooked up, and lightly fine-tuned where it actually pays off.</p>
+            </div>
+            <div class="card">
+                <h3>Serving &amp; Access Control</h3>
+                <p>Production serving stack behind your auth: users, groups, quotas and logging wired into your existing identity system.</p>
+            </div>
+            <div class="card">
+                <h3>Managed Operations</h3>
+                <p>Monitoring, patching, model refreshes and capacity planning — as a monthly service, or transferred to your team with runbooks.</p>
+            </div>
+        </div>
+        <div class="model-strip reveal">
+            <p class="center-line">Vendor-neutral: we tune the model-and-runtime mix to your hardware and tasks — then benchmark it honestly.</p>
+            <div class="logo-grid">
+                <div class="logo-chip"><img class="mark" src="Images-logos/qwen.svg" alt="" loading="lazy"><b>Qwen</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/deepseek.svg" alt="" loading="lazy"><b>DeepSeek</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/meta.svg" alt="" loading="lazy"><b>Llama</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/mistralai.svg" alt="" loading="lazy"><b>Mistral</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/claude.svg" alt="" loading="lazy"><b>Claude</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/ollama.svg" alt="" loading="lazy"><b>Ollama</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/vllm.svg" alt="" loading="lazy"><b>vLLM</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/lmstudio.svg" alt="" loading="lazy"><b>LM Studio</b></div>
+                <div class="logo-chip"><img class="mark" src="Images-logos/huggingface.svg" alt="" loading="lazy"><b>Hugging Face</b></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="feature-row reverse">
+            <div class="feature-media"><img src="Images-NWW/Cloud strategy.png" alt="Hybrid AI strategy — private models plus cloud APIs under one policy"></div>
+            <div class="feature-copy reveal">
+                <span class="kicker">Hybrid, when it makes sense</span>
+                <h2>Private where it must be. Cloud where it pays.</h2>
+                <p>Many clients run a split: sensitive workloads on local models, general-purpose reasoning through vetted cloud APIs — with routing rules and a single usage policy in front of both. We design, secure and operate that boundary so your staff never have to think about it.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="cta-band reveal">
+            <div>
+                <h2>Find out what a local deployment would cost you.</h2>
+                <p>A one-hour sizing session gets you a hardware shortlist, candidate models and a ballpark — no obligation.</p>
+            </div>
+            <a class="btn btn-cta" href="contact.html">Book a Sizing Session</a>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h4>NWW — Networks Work, Inc.</h4>
+                <p>AI consulting with an infrastructure-and-security DNA. We design, deploy and protect AI systems that work inside your network — not just on your demo slide.</p>
+            </div>
+            <div>
+                <h4>AI Services</h4>
+                <ul>
+                    <li><a href="deployment.html">Local Model Deployment</a></li>
+                    <li><a href="knowledge-base.html">LLM Wiki Knowledge Base</a></li>
+                    <li><a href="agents.html">Agentic Applications</a></li>
+                    <li><a href="agents.html#support">Support Agent Bots</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Advisory</h4>
+                <ul>
+                    <li><a href="security.html">AI Security Consulting</a></li>
+                    <li><a href="transformation.html">AI Transformation</a></li>
+                    <li><a href="transformation.html#adoption">AI Adoption</a></li>
+                    <li><a href="about.html">Why NWW</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:contact@networkswork.com">contact@networkswork.com</a></li>
+                    <li><a href="contact.html">Book a discovery call</a></li>
+                    <li><a href="https://www.networkswork.com">networkswork.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2017–<span data-year>2026</span> Networks Work, Inc. All rights reserved.</span>
+            <span>AI Consulting · Private AI · Security</span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

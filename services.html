@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Services — NWW | Deployment, Knowledge Bases, Agents, Security &amp; Adoption</title>
+    <meta name="description" content="NWW's AI service portfolio: local model deployment, LLM wiki knowledge bases, agentic application development, support agent bots, AI security consulting, AI transformation and adoption.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav">
+        <a class="brand" href="index.html">
+            <img src="Images-NWW/NWW-logo-small.png" alt="NWW — Networks Work, Inc.">
+            <span class="brand-tag">Networks Work, Inc.<br>AI Consulting &amp; Security</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown active">
+                <a href="services.html">AI Services <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="services.html">All AI Services<small>The full portfolio at a glance</small></a>
+                    <a href="deployment.html">Local Model Deployment<small>Private AI on your own hardware</small></a>
+                    <a href="knowledge-base.html">LLM Wiki Knowledge Base<small>Your company knowledge, searchable</small></a>
+                    <a href="agents.html">Agentic Apps &amp; Support Bots<small>Software that acts, not just answers</small></a>
+                    <a href="security.html">AI Security Consulting<small>Protect your data, models and users</small></a>
+                    <a href="transformation.html">AI Transformation &amp; Adoption<small>Strategy, roadmap and enablement</small></a>
+                </div>
+            </li>
+            <li><a href="security.html">AI Security</a></li>
+            <li><a href="transformation.html">Transformation</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a class="btn btn-cta btn-nav" href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero page-hero">
+    <div class="container hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> / AI Services</div>
+        <div class="eyebrow">AI Services</div>
+        <h1>Enterprise AI services, <span class="hl">end to end</span>.</h1>
+        <p class="lead">Every service below can stand alone — and they compound. A deployed model feeds your knowledge base; your knowledge base powers your agents; our security review protects the whole stack.</p>
+        <div class="hero-actions">
+            <a class="btn btn-cta" href="contact.html">Scope a Service</a>
+            <a class="btn btn-ghost" href="#start">Not sure where to start?</a>
+        </div>
+    </div>
+    <img class="hero-banner" src="Images-NWW/AI-Agent.png" alt="Agentic AI built and operated by NWW">
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="grid grid-2 reveal">
+            <div class="card" id="deployment">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><line x1="7" y1="7.5" x2="7.01" y2="7.5"/><line x1="7" y1="16.5" x2="7.01" y2="16.5"/><line x1="11" y1="7.5" x2="15" y2="7.5"/><line x1="11" y1="16.5" x2="15" y2="16.5"/></svg></div>
+                <h3>Local Model Deployment</h3>
+                <p><b>Best for:</b> privacy, compliance, predictable cost, offline sites.</p>
+                <ul>
+                    <li>GPU server sizing, build and benchmarking</li>
+                    <li>Open-weight models (Llama, Qwen, Mistral) fine-tuned to your work</li>
+                    <li>Hybrid options: private + cloud APIs under one policy</li>
+                    <li>Monitoring, updates and model refresh as a managed service</li>
+                </ul>
+                <a class="card-link" href="deployment.html">Local Model Deployment details →</a>
+            </div>
+            <div class="card" id="kb">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="15" y2="7"/></svg></div>
+                <h3>LLM Wiki Knowledge Base</h3>
+                <p><b>Best for:</b> scattered SOPs, tribal knowledge, onboarding, audits.</p>
+                <ul>
+                    <li>Ingest policies, tickets, manuals, drives and wikis</li>
+                    <li>Curated knowledge pages with sources and citations</li>
+                    <li>Natural-language search your staff and your agents both use</li>
+                    <li>Stays current: new documents keep the wiki compiled</li>
+                </ul>
+                <a class="card-link" href="knowledge-base.html">Knowledge Base details →</a>
+            </div>
+            <div class="card" id="agentic">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><line x1="12" y1="4" x2="12" y2="8"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="13.5" r="0.6" fill="currentColor"/><circle cx="15" cy="13.5" r="0.6" fill="currentColor"/><path d="M9.5 17h5"/><line x1="4" y1="12" x2="2" y2="12"/><line x1="22" y1="12" x2="20" y2="12"/></svg></div>
+                <h3>Agentic Application Development</h3>
+                <p><b>Best for:</b> repetitive multi-step back-office work.</p>
+                <ul>
+                    <li>Agents that plan, use tools and touch your real systems</li>
+                    <li>Human-in-the-loop approvals for anything consequential</li>
+                    <li>Full audit trail: every action logged and reviewable</li>
+                    <li>Built to run on your deployed models, not a public API</li>
+                </ul>
+                <a class="card-link" href="agents.html">Agentic Apps details →</a>
+            </div>
+            <div class="card" id="bots">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><line x1="8.5" y1="11.5" x2="8.51" y2="11.5"/><line x1="12" y1="11.5" x2="12.01" y2="11.5"/><line x1="15.5" y1="11.5" x2="15.51" y2="11.5"/></svg></div>
+                <h3>Support Agent Bots</h3>
+                <p><b>Best for:</b> helpdesks, call centers, customer queues.</p>
+                <ul>
+                    <li>Answers from your approved knowledge, never invented</li>
+                    <li>Ticket triage, categorization and suggested resolutions</li>
+                    <li>Clean handoff to humans with full context</li>
+                    <li>Channels: web, email, Teams/Slack, phone integrations</li>
+                </ul>
+                <a class="card-link" href="agents.html#support">Support Bot details →</a>
+            </div>
+            <div class="card" id="sec">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+                <h3>AI Security Consulting</h3>
+                <p><b>Best for:</b> risk, governance and compliance of AI systems.</p>
+                <ul>
+                    <li>AI threat modeling: leakage, injection, over-privileged tools</li>
+                    <li>Access control and data boundaries for model access</li>
+                    <li>Audit-ready documentation and AI usage policy</li>
+                    <li>Backed by our core security practice: audits, IAM, incident response, PCI DSS</li>
+                </ul>
+                <a class="card-link" href="security.html">AI Security details →</a>
+            </div>
+            <div class="card" id="transform">
+                <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
+                <h3>AI Transformation &amp; Adoption</h3>
+                <p><b>Best for:</b> leadership deciding where AI goes, and teams using it daily.</p>
+                <ul>
+                    <li>Opportunity mapping and prioritized AI roadmap</li>
+                    <li>Pilot-to-production governance and ROI measurement</li>
+                    <li>Staff AI literacy training and change management</li>
+                    <li>Our AI Adoption Framework, run on your terms</li>
+                </ul>
+                <a class="card-link" href="transformation.html">Transformation details →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="tools">
+    <div class="container">
+        <div class="section-head center">
+            <span class="kicker">Technology stack</span>
+            <h2>Framework-agnostic by design.</h2>
+            <p>Every engagement runs on mature, inspectable tools — chosen for the job, not for a partnership deal.</p>
+        </div>
+        <div class="grid reveal">
+            <div class="card">
+                <h3>Agent frameworks &amp; orchestration</h3>
+                <p>Where agent logic lives:</p>
+                <div class="logo-grid tight">
+                    <div class="logo-chip"><img class="mark" src="Images-logos/langchain.svg" alt="" loading="lazy"><b>LangChain</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/langgraph.svg" alt="" loading="lazy"><b>LangGraph</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/google.svg" alt="" loading="lazy"><b>Google ADK</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/googlegemini.svg" alt="" loading="lazy"><b>Gemini</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/modelcontextprotocol.svg" alt="" loading="lazy"><b>MCP</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/openclaw.svg" alt="" loading="lazy"><b>OpenClaw</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/opencode.svg" alt="" loading="lazy"><b>OpenCode</b></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Frontier &amp; open models</h3>
+                <p>Model-agnostic — API or on-prem:</p>
+                <div class="logo-grid tight">
+                    <div class="logo-chip"><img class="mark" src="Images-logos/claude.svg" alt="" loading="lazy"><b>Claude</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/openai.svg" alt="" loading="lazy"><b>OpenAI</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/deepseek.svg" alt="" loading="lazy"><b>DeepSeek</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/qwen.svg" alt="" loading="lazy"><b>Qwen</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/meta.svg" alt="" loading="lazy"><b>Llama</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/mistralai.svg" alt="" loading="lazy"><b>Mistral</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/huggingface.svg" alt="" loading="lazy"><b>Hugging Face</b></div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Runtimes &amp; serving</h3>
+                <p>Local inference stacks we operate:</p>
+                <div class="logo-grid tight">
+                    <div class="logo-chip"><img class="mark" src="Images-logos/ollama.svg" alt="" loading="lazy"><b>Ollama</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/vllm.svg" alt="" loading="lazy"><b>vLLM</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/lmstudio.svg" alt="" loading="lazy"><b>LM Studio</b></div>
+                    <div class="logo-chip"><b>llama.cpp</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/python.svg" alt="" loading="lazy"><b>Python</b></div>
+                    <div class="logo-chip"><img class="mark" src="Images-logos/docker.svg" alt="" loading="lazy"><b>Docker</b></div>
+                </div>
+            </div>
+        </div>
+        <p class="fineprint">Product names and logos are trademarks of their respective owners, shown to identify the technologies we design and build with.</p>
+    </div>
+</section>
+
+<section class="section" id="start">
+    <div class="container">
+        <div class="section-head">
+            <span class="kicker">Which service first?</span>
+            <h2>Start where the pain is loudest.</h2>
+        </div>
+        <div class="table-wrap reveal">
+            <table class="compare">
+                <thead>
+                    <tr><th>If you're saying…</th><th>Start with</th><th>First win in</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>"We can't send our data to public AI tools."</td><td class="good">Local Model Deployment</td><td>4–6 weeks</td></tr>
+                    <tr><td>"Nobody can find the right procedure."</td><td class="good">LLM Wiki Knowledge Base</td><td>2–4 weeks</td></tr>
+                    <tr><td>"Our team drowns in routine tickets and paperwork."</td><td class="good">Support Agent Bots</td><td>3–5 weeks</td></tr>
+                    <tr><td>"This manual multi-step process runs on hope and spreadsheets."</td><td class="good">Agentic Applications</td><td>6–10 weeks</td></tr>
+                    <tr><td>"Leadership wants AI — and a risk story we can defend."</td><td class="good">AI Transformation + Security Review</td><td>2 weeks to roadmap</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="cta-band reveal">
+            <div>
+                <h2>Get a fixed-scope proposal, not a vague engagement.</h2>
+                <p>Tell us the problem. We'll tell you the service, the timeline and the price.</p>
+            </div>
+            <a class="btn btn-cta" href="contact.html">Request a Proposal</a>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h4>NWW — Networks Work, Inc.</h4>
+                <p>AI consulting with an infrastructure-and-security DNA. We design, deploy and protect AI systems that work inside your network — not just on your demo slide.</p>
+            </div>
+            <div>
+                <h4>AI Services</h4>
+                <ul>
+                    <li><a href="deployment.html">Local Model Deployment</a></li>
+                    <li><a href="knowledge-base.html">LLM Wiki Knowledge Base</a></li>
+                    <li><a href="agents.html">Agentic Applications</a></li>
+                    <li><a href="agents.html#support">Support Agent Bots</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Advisory</h4>
+                <ul>
+                    <li><a href="security.html">AI Security Consulting</a></li>
+                    <li><a href="transformation.html">AI Transformation</a></li>
+                    <li><a href="transformation.html#adoption">AI Adoption</a></li>
+                    <li><a href="about.html">Why NWW</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:contact@networkswork.com">contact@networkswork.com</a></li>
+                    <li><a href="contact.html">Book a discovery call</a></li>
+                    <li><a href="https://www.networkswork.com">networkswork.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2017–<span data-year>2026</span> Networks Work, Inc. All rights reserved.</span>
+            <span>AI Consulting · Private AI · Security</span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

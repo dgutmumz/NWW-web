@@ -2,133 +2,185 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=, initial-scale=1.0">
-
-    <title>NWW</title>
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link rel="stylesheet" href="contact.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact NWW — Book Your AI Discovery Session</title>
+    <meta name="description" content="Contact Networks Work, Inc. for AI consulting: local model deployment, knowledge bases, agentic applications, support bots, AI security and transformation. Book a no-cost discovery session.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
 </head>
 <body>
 
-   
-    <div class="container">
-        <div class="nav-wrapper">
-            
-            <div class="right-nav">
-                <div class="NWW">
-                    <div><a href="index.html"><img src="Images-NWW/NWW-logo-small.png" alt="Logo for NWW"></a></div>  
-
+<header class="site-header">
+    <div class="container nav">
+        <a class="brand" href="index.html">
+            <img src="Images-NWW/NWW-logo-small.png" alt="NWW — Networks Work, Inc.">
+            <span class="brand-tag">Networks Work, Inc.<br>AI Consulting &amp; Security</span>
+        </a>
+        <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+                <a href="services.html">AI Services <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="services.html">All AI Services<small>The full portfolio at a glance</small></a>
+                    <a href="deployment.html">Local Model Deployment<small>Private AI on your own hardware</small></a>
+                    <a href="knowledge-base.html">LLM Wiki Knowledge Base<small>Your company knowledge, searchable</small></a>
+                    <a href="agents.html">Agentic Apps &amp; Support Bots<small>Software that acts, not just answers</small></a>
+                    <a href="security.html">AI Security Consulting<small>Protect your data, models and users</small></a>
+                    <a href="transformation.html">AI Transformation &amp; Adoption<small>Strategy, roadmap and enablement</small></a>
                 </div>
-              
-         
+            </li>
+            <li><a href="security.html">AI Security</a></li>
+            <li><a href="transformation.html">Transformation</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="active"><a class="btn btn-cta btn-nav" href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+</header>
+
+<section class="hero page-hero">
+    <div class="container hero-inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+        <div class="eyebrow">Contact</div>
+        <h1>Tell us the problem. <span class="hl">We'll tell you if AI is the answer.</span></h1>
+        <p class="lead">No-cost discovery session: one hour, your people, our engineers. You leave with an honest read on where AI helps — even when "not yet" is the honest answer.</p>
+    </div>
+    <img class="hero-banner" src="Images-NWW/Contact Us.png" alt="Contact NWW">
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-card reveal">
+                <h2>Direct lines</h2>
+                <div class="contact-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <div>
+                        <b>Email</b>
+                        <a href="mailto:contact@networkswork.com?subject=AI%20Discovery%20Session%20Request">contact@networkswork.com</a><br>
+                        <span>We reply within one business day.</span>
+                    </div>
+                </div>
+                <div class="contact-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <div>
+                        <b>Phone</b>
+                        <a href="tel:+10000000000">+1 (000) 000-0000</a><br>
+                        <span>Existing clients — your usual support line still applies.</span>
+                    </div>
+                </div>
+                <div class="contact-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <div>
+                        <b>Office</b>
+                        <span>[Street address]<br>[City, State ZIP]</span>
+                    </div>
+                </div>
+                <div class="contact-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    <div>
+                        <b>Availability</b>
+                        <span>Business hours for consulting, always-on for managed support — the way it's been since 2017.</span>
+                    </div>
+                </div>
             </div>
 
-            <div class="left-nav">
-                <div class="nav-link-wrapper">           
-                    <a href="home.html">HOME</a>  
-                </div>   
-                <div class="nav-link-wrapper">  
-                    <a href="ai.html">AI & AI</a>
-                </div>   
-                <div class="nav-link-wrapper">  
-                    <a href="network.html">NETWORK</a>
-                </div>   
-                <div class="nav-link-wrapper">  
-                    <a href="security.html">SECURITY</a>
-                </div>   
-                <div class="nav-link-wrapper">  
-                    <a href="cloud.html">Cloud</a>
-                </div>   
-                <div class="nav-link-wrapper">      
-                    <a href="compliance.html">COMPLIANCE</a>
-                </div>   
-                <div class="nav-link-wrapper"  active-nav-link>  
-                    <a href="contact.html"> <button type="button" formaction="index.html">Contact Us</button></a>
-                </div>
-                  
-            </div>  
+            <div class="contact-card reveal">
+                <h2>Book a discovery session</h2>
+                <p style="color:var(--muted); font-size:.92rem;">What's the process or problem you want AI to touch? Rough answers are fine.</p>
+                <form id="contactForm">
+                    <div class="field">
+                        <label for="cname">Your name</label>
+                        <input id="cname" name="name" required placeholder="Jane Smith">
+                    </div>
+                    <div class="field">
+                        <label for="cemail">Work email</label>
+                        <input id="cemail" name="email" type="email" required placeholder="jane@company.com">
+                    </div>
+                    <div class="field">
+                        <label for="ctopic">I'm interested in</label>
+                        <select id="ctopic" name="topic">
+                            <option>AI Discovery Session (no cost)</option>
+                            <option>Local Model Deployment / Private AI</option>
+                            <option>LLM Wiki Knowledge Base</option>
+                            <option>Agentic Application Development</option>
+                            <option>Support Agent Bots</option>
+                            <option>AI Security Review</option>
+                            <option>AI Transformation &amp; Adoption</option>
+                            <option>Existing client — support question</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="cmsg">Message</label>
+                        <textarea id="cmsg" name="message" placeholder="Tell us about the process, the data, and the headache…"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-cta">Send to NWW</button>
+                    <p id="formNote" style="font-size:.8rem; color:var(--muted); margin-top:12px;">
+                        Your email app will open with the message pre-filled — nothing is sent until you hit send there.
+                    </p>
+                </form>
+                <script>
+                document.getElementById('contactForm').addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    var n = document.getElementById('cname').value;
+                    var m = document.getElementById('cemail').value;
+                    var t = document.getElementById('ctopic').value;
+                    var b = document.getElementById('cmsg').value;
+                    var body = 'Name: ' + n + '\nReply-to: ' + m + '\nTopic: ' + t + '\n\n' + b;
+                    window.location.href = 'mailto:contact@networkswork.com?subject=' +
+                        encodeURIComponent('[' + t + '] Website inquiry — ' + n) +
+                        '&body=' + encodeURIComponent(body);
+                });
+                </script>
+            </div>
         </div>
-    
-
-
-        <div id="slider">
-            <figure>
-             
-
-                <a href="network.html">
-                    <img src="Images-NWW/Contact Us.png" width="360px">
-                </a>
-
-
-            </figure>
-
-        </div>
-
-        <div class="Redline">       </div> 
-    
-        <div class="flipper">   
-
-
-    
-            <a href="security.html">
-                <div class="image-container fade1">
-                    <img src="Images-S/Icon-phone2.png">   
-                </div>            
-            </a>   
-                
-    
-            <a href="wireless.html">
-                <div class="image-container fade2">
-                    <img src="Images-S/Icon-mail2.png">   
-                </div>
-            </a>
-
-            <a href="wireless.html">
-                <div class="image-container fade3">
-                    <img src="Images-S/Icon-www.png">   
-                </div>
-            </a>
-
-            <a href="cloud.html">
-                <div class="image-container fade4">
-                    <img src="Images-S/Icon-phone.png">   
-                </div>
-            </a>
-            
-
-        </div>
-
-        <div class="Redline">       </div>
-
-
     </div>
+</section>
 
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h4>NWW — Networks Work, Inc.</h4>
+                <p>AI consulting with an infrastructure-and-security DNA. We design, deploy and protect AI systems that work inside your network — not just on your demo slide.</p>
+            </div>
+            <div>
+                <h4>AI Services</h4>
+                <ul>
+                    <li><a href="deployment.html">Local Model Deployment</a></li>
+                    <li><a href="knowledge-base.html">LLM Wiki Knowledge Base</a></li>
+                    <li><a href="agents.html">Agentic Applications</a></li>
+                    <li><a href="agents.html#support">Support Agent Bots</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Advisory</h4>
+                <ul>
+                    <li><a href="security.html">AI Security Consulting</a></li>
+                    <li><a href="transformation.html">AI Transformation</a></li>
+                    <li><a href="transformation.html#adoption">AI Adoption</a></li>
+                    <li><a href="about.html">Why NWW</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:contact@networkswork.com">contact@networkswork.com</a></li>
+                    <li><a href="contact.html">Book a discovery call</a></li>
+                    <li><a href="https://www.networkswork.com">networkswork.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2017–<span data-year>2026</span> Networks Work, Inc. All rights reserved.</span>
+            <span>AI Consulting · Private AI · Security</span>
+        </div>
+    </div>
+</footer>
 
-    <footer>
-                             &#169; 2017-2026 &ensp;&ensp;&ensp;  Copy Right of Networks Work, Inc. 
-    </footer>
-
-</div>
-
-    
 </body>
-
-<script>
-    const portfolioItems = document.querySelectorAll('.portfolio-item-wrapper')
-    portfolioItems.forEach(portfolioItem => {
-       portfolioItem.addEventListener('mouseover', () => {
-           portfolioItem.childNodes[1].classList.add('img-darken'); 
-   
-       })
-
-       portfolioItem.addEventListener('mouseout', () => {
-           portfolioItem.childNodes[1].classList.remove('img-darken'); 
-   
-       })
-    })
-     
-</script>
-
-
 </html>
