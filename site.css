@@ -200,10 +200,10 @@ img { max-width: 100%; height: auto; display: block; }
 
 .btn {
   display: inline-block;
-  padding: 12px 26px;
+  padding: 8px 22px;
   border-radius: 10px;
   font-weight: 700;
-  font-size: .92rem;
+  font-size: .88rem;
   text-decoration: none;
   transition: transform .15s, box-shadow .2s, background .2s;
   cursor: pointer;
@@ -304,6 +304,30 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 46px; }
+
+/* heroes that end in the banner image: tighten the buttons→image gap */
+.hero:has(.hero-banner) .hero-actions { margin-bottom: 22px; }
+.hero:has(.hero-banner) .hero-inner { padding-bottom: 10px; }
+
+/* ---------- Hero icon: one spin, rock left/right, settle ---------- */
+.hero-icon {
+  float: right;
+  width: 118px; height: 118px;
+  margin: 4px 0 16px 28px;
+  filter: drop-shadow(0 8px 20px rgba(2, 10, 20, .45));
+  animation: heroIconSettle 2.4s ease-in-out both;
+}
+
+@keyframes heroIconSettle {
+  0%   { transform: rotate(0deg); }
+  40%  { transform: rotate(360deg); }  /* one full spin */
+  50%  { transform: rotate(376deg); }  /* rock +16° */
+  60%  { transform: rotate(344deg); }  /* rock −16° */
+  70%  { transform: rotate(369deg); }  /* +9° */
+  80%  { transform: rotate(352deg); }  /* −8° */
+  90%  { transform: rotate(363deg); }  /* +3° */
+  100% { transform: rotate(360deg); }  /* still */
+}
 
 .hero-banner {
   position: relative;
@@ -668,6 +692,7 @@ html.js-reveal .reveal.visible { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html.js-reveal .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-icon { animation: none; }
   html { scroll-behavior: auto; }
 }
 
@@ -699,7 +724,8 @@ html.js-reveal .reveal.visible { opacity: 1; transform: none; }
   .dropdown-panel { position: static; opacity: 1; transform: none; pointer-events: auto;
     box-shadow: none; border: 0; padding: 0 0 4px 14px; min-width: 0; display: none; }
   .dropdown.open .dropdown-panel { display: block; }
-  .hero-inner { padding-top: 58px; }
+  .hero-inner { padding-top: 58px; display: flex; flex-direction: column; }
+  .hero-icon { float: none; align-self: center; order: -1; width: 84px; height: 84px; margin: 0 0 18px; }
   .cta-band { padding: 34px 26px; }
 }
 
