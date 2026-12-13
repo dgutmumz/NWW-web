@@ -13,7 +13,7 @@
   --cyan-glow: #4de3f4;
   --red:       #e8491d;   /* NWW signature red (from logo) */
   --red-deep:  #c93a12;
-  --bg:        #f4f8fb;
+  --bg:        #1874CD;   /* dodger-blue page canvas (13 Dec 2026) */
   --card:      #ffffff;
   --ink:       #16283a;
   --muted:     #5b6b7c;
@@ -717,3 +717,30 @@ html.js-reveal .reveal.visible { opacity: 1; transform: none; }
 .fineprint { font-size: .78rem; color: var(--muted); margin-top: 22px; }
 .logo-grid + .fineprint { text-align: center; }
 /* Trademarks belong to their respective owners; logos identify technologies we work with. */
+
+/* ---------- Blue canvas (#1874CD) — light type on bare content ----------
+   Only text sitting DIRECTLY on the page canvas switches to light colors.
+   Cards, steps, stats, tables, hero, CTA bands, header and footer keep their
+   own backgrounds and unchanged (dark) text. Verified: no section-head,
+   feature-copy or checklist is nested inside a card on any page. */
+
+.section-head h2,
+.feature-copy h2 { color: #fff; }
+
+.section-head .kicker,
+.feature-copy .kicker { color: #fff; }
+
+.section-head p,
+.feature-copy p { color: #f5faff; }
+
+.checklist li { color: #f5faff; }
+
+/* bare intro/standalone paragraphs directly inside a section container */
+.section > .container > p { color: #f5faff; }
+
+.center-line,
+.fineprint { color: #f5faff; }
+
+/* technology logo captions: light on canvas, muted inside white cards */
+.logo-chip b { color: #f5faff; }
+.card .logo-chip b { color: var(--muted); }
