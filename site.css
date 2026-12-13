@@ -138,6 +138,20 @@ img { max-width: 100%; height: auto; display: block; }
   content: "";
 }
 
+/* Bridge the 6px gap between the nav link and the dropdown panel so hover
+   is never lost while moving the mouse down (desktop only — on mobile the
+   panel is static/accordion via .dropdown.open). */
+@media (min-width: 821px) {
+  .dropdown::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: 12px;
+  }
+}
+
 .dropdown .caret {
   display: inline-block;
   width: 0; height: 0;
