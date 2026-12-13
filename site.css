@@ -292,12 +292,12 @@ img { max-width: 100%; height: auto; display: block; }
   border-radius: 2px;
 }
 
-.hero h1 { color: #fff; margin-bottom: 18px; }
+.hero h1 { color: #fff; margin-bottom: 18px; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
 
 .hero h1 .hl { color: var(--cyan-glow); }
 
 .hero .lead {
-  font-size: 1.12rem;
+  font-size: 1rem;
   color: #b9d2e2;
   max-width: 640px;
   margin-bottom: 30px;
