@@ -35,7 +35,18 @@
                     <a href="transformation.html">AI Transformation &amp; Adoption<small>Strategy, roadmap and enablement</small></a>
                 </div>
             </li>
-            <li class="active"><a href="security.html">AI Security</a></li>
+            <li class="dropdown active">
+                <a href="security.html">AI Security <span class="caret"></span></a>
+                <div class="dropdown-panel">
+                    <a href="security.html">AI Security Consulting<small>Overview, reviews and engagements</small></a>
+                    <a href="security.html#governance">AI Acceptable Use &amp; Governance<small>Policy, inventory, risk ratings</small></a>
+                    <a href="security.html#privacy">Privacy &amp; Data Protection in AI<small>Leakage, residency, retention</small></a>
+                    <a href="security.html#model-app">Model &amp; Application Security<small>OWASP LLM Top 10, secure coding, supply chain</small></a>
+                    <a href="security.html#agentic">Agentic &amp; Assistant Security<small>OWASP Agentic Top 10, tool permissions</small></a>
+                    <a href="security.html#redteam">AI Red Teaming<small>Adversarial testing and remediation</small></a>
+                    <a href="security.html#monitoring">Monitoring &amp; Incident Response<small>AI logs, drift, IR playbooks</small></a>
+                </div>
+            </li>
             <li><a href="transformation.html">Transformation</a></li>
             <li><a href="about.html">About</a></li>
             <li><a class="btn btn-cta btn-nav" href="contact.html">Contact Us</a></li>
@@ -79,6 +90,42 @@
             <div class="card">
                 <h3>Secure Agent Operations</h3>
                 <p>Zero-trust applied to AI: every agent action is untrusted until explicitly authorized — least-privilege service accounts, approval gates and tamper-evident logs in production.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+        <div class="section-head center">
+            <span class="kicker">AI security services</span>
+            <h2>Security for every layer of your AI stack.</h2>
+            <p>From policy to production. Each discipline below stands alone — and together they cover the full AI security lifecycle.</p>
+        </div>
+        <div class="grid reveal">
+            <div class="card" id="governance">
+                <h3>AI Acceptable Use &amp; Governance</h3>
+                <p>Acceptable-use policy, an inventory of every model, agent and AI feature, risk ratings and shadow-AI discovery — the documentation your auditors and counsel can actually read.</p>
+            </div>
+            <div class="card" id="privacy">
+                <h3>Privacy &amp; Data Protection in AI</h3>
+                <p>PII and regulated data leakage through prompts and outputs, data residency and retention rules, de-identification pipelines, and vendor/DPA review — privacy by design for AI workloads.</p>
+            </div>
+            <div class="card" id="model-app">
+                <h3>Model &amp; Application Security</h3>
+                <p>OWASP Top 10 for LLM Applications: prompt injection, insecure output handling, model denial of service. Secure coding standards for AI apps, plus supply-chain and provenance checks on models, weights and dependencies.</p>
+            </div>
+            <div class="card" id="agentic">
+                <h3>Agentic &amp; Personal Assistant Security</h3>
+                <p>OWASP Top 10 for Agentic Applications (2026): goal hijacking, tool misuse, multi-agent cascade attacks. Least-privilege tool accounts, approval gates, agent identity and tamper-evident logs.</p>
+            </div>
+            <div class="card" id="redteam">
+                <h3>AI Red Teaming</h3>
+                <p>Adversarial testing by security engineers — injection, jailbreaks, data extraction, agent manipulation. Automated benchmark suites combined with manual exploitation; findings come with concrete remediation, not just a score.</p>
+            </div>
+            <div class="card" id="monitoring">
+                <h3>Monitoring &amp; Incident Response</h3>
+                <p>AI-specific logging, drift and anomaly detection, and IR playbooks for model and agent incidents — leakage, runaway agents, poisoned data — wired into your existing SOC.</p>
             </div>
         </div>
     </div>
