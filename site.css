@@ -314,6 +314,7 @@ img { max-width: 100%; height: auto; display: block; }
   float: right;
   width: 124px; height: auto;
   margin: 0 0 16px 28px;
+  border-radius: var(--radius);
   filter: drop-shadow(0 8px 20px rgba(2, 10, 20, .45));
   animation: heroIconSettle 2.4s ease-in-out both;
 }
