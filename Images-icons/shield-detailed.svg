@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <radialGradient id="sg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#4de3f4" stop-opacity=".30"/>
+      <stop offset="65%" stop-color="#4de3f4" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#4de3f4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2540"/>
+      <stop offset="100%" stop-color="#123a5e"/>
+    </linearGradient>
+    <linearGradient id="se" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4de3f4"/>
+      <stop offset="100%" stop-color="#00bcd4"/>
+    </linearGradient>
+  </defs>
+  <!-- ambient glow -->
+  <circle cx="60" cy="58" r="54" fill="url(#sg)"/>
+  <!-- shield body -->
+  <path d="M60 13 25 26v24.5c0 22 14.6 40.2 35 46.5 20.4-6.3 35-24.5 35-46.5V26L60 13Z"
+        fill="url(#sb)" stroke="url(#se)" stroke-width="3" stroke-linejoin="round"/>
+  <!-- inner bevel -->
+  <path d="M60 20.5 31.5 31v19c0 18.4 12.1 33.7 28.5 39.1 16.4-5.4 28.5-20.7 28.5-39.1V31L60 20.5Z"
+        stroke="#4de3f4" stroke-opacity=".38" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+  <!-- circuit traces -->
+  <g stroke="#4de3f4" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <path d="M40 40h7.5l4.5 4.5H60"/>
+    <path d="M80 40h-7.5L68 44.5"/>
+    <path d="M60 82v-6.5"/>
+  </g>
+  <g fill="#4de3f4" fill-opacity=".9">
+    <circle cx="40" cy="40" r="2.3"/>
+    <circle cx="80" cy="40" r="2.3"/>
+    <circle cx="60" cy="82" r="2.3"/>
+    <circle cx="60" cy="44.5" r="1.6"/>
+  </g>
+  <!-- checkmark -->
+  <path d="m46.5 57.5 9.5 9.5 18-19" stroke="#ffffff" stroke-width="5.2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m46.5 57.5 9.5 9.5 18-19" stroke="#4de3f4" stroke-opacity=".5" stroke-width="1.4"
+        stroke-linecap="round" stroke-linejoin="round" transform="translate(1.4 1.6)"/>
+</svg>

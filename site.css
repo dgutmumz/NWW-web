@@ -312,8 +312,8 @@ img { max-width: 100%; height: auto; display: block; }
 /* ---------- Hero icon: one spin, rock left/right, settle ---------- */
 .hero-icon {
   float: right;
-  width: 118px; height: 118px;
-  margin: 4px 0 16px 28px;
+  width: 124px; height: auto;
+  margin: 0 0 16px 28px;
   filter: drop-shadow(0 8px 20px rgba(2, 10, 20, .45));
   animation: heroIconSettle 2.4s ease-in-out both;
 }
@@ -725,7 +725,7 @@ html.js-reveal .reveal.visible { opacity: 1; transform: none; }
     box-shadow: none; border: 0; padding: 0 0 4px 14px; min-width: 0; display: none; }
   .dropdown.open .dropdown-panel { display: block; }
   .hero-inner { padding-top: 58px; display: flex; flex-direction: column; }
-  .hero-icon { float: none; align-self: center; order: -1; width: 84px; height: 84px; margin: 0 0 18px; }
+  .hero-icon { float: none; align-self: center; order: -1; width: 88px; height: auto; margin: 0 0 18px; }
   .cta-band { padding: 34px 26px; }
 }
 
