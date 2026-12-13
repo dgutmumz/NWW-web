@@ -45,7 +45,7 @@ h1, h2, h3, .brand-word {
   color: var(--navy-900);
 }
 
-h1 { font-size: clamp(1.65rem, 3.6vw, 2.5rem); font-weight: 800; letter-spacing: -.02em; }
+h1 { font-size: clamp(1.45rem, 3vw, 2.15rem); font-weight: 800; letter-spacing: -.02em; }
 h2 { font-size: clamp(1.3rem, 2.5vw, 1.75rem); font-weight: 700; letter-spacing: -.01em; }
 h3 { font-size: 1.05rem; font-weight: 700; }
 
